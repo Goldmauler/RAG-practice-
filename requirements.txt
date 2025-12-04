@@ -1,0 +1,11 @@
+# Desktop Clutter Organizer - Dependencies
+# =========================================
+# Core dependencies (Python standard library - no installation needed)
+# - os, sys, json, shutil, logging, argparse, pathlib, datetime
+
+# Optional dependencies for enhanced features
+colorama>=0.4.6      # Colored terminal output
+tqdm>=4.66.1         # Progress bars for large operations
+watchdog>=3.0.0      # File system monitoring for auto-organization
+schedule>=1.2.1      # Task scheduling
+python-dotenv>=1.0.0 # Environment configuration

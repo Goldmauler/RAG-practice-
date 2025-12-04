@@ -1,0 +1,36 @@
+{
+    "version": "1.0.0",
+    "project": {
+        "name": "Desktop Clutter Organizer",
+        "description": "A Python automation script that organizes messy desktop files into categorized folders",
+        "type": "automation-script",
+        "language": "python",
+        "framework": null
+    },
+    "ai_assistance": {
+        "enabled": true,
+        "features": {
+            "code_generation": true,
+            "code_review": true,
+            "documentation": true,
+            "testing": true,
+            "refactoring": true
+        },
+        "context": {
+            "include_patterns": ["*.py", "*.json", "*.md", "*.txt"],
+            "exclude_patterns": ["*.log", "__pycache__/*", "*.pyc"]
+        }
+    },
+    "development": {
+        "entry_point": "organize.py",
+        "test_directory": "tests",
+        "config_file": "config.json"
+    },
+    "metadata": {
+        "author": "Vimal",
+        "github": "Goldmauler",
+        "challenge": "AI for Bharat - Week 2: Lazy Automation",
+        "created_at": "2024-12-04",
+        "last_modified": "2024-12-04"
+    }
+}

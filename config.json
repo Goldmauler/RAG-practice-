@@ -1,0 +1,18 @@
+{
+    "target_path": null,
+    "ignore_patterns": [
+        "desktop.ini",
+        "Thumbs.db",
+        ".DS_Store",
+        "*.tmp",
+        "*.lnk"
+    ],
+    "ignore_folders": true,
+    "create_date_folders": false,
+    "custom_categories": {
+        "Work_Documents": [".docx", ".xlsx", ".pptx"],
+        "Screenshots": []
+    },
+    "log_file": "organizer.log",
+    "generate_undo": true
+}
